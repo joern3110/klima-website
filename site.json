@@ -1,0 +1,24 @@
+{
+  "_hinweis": "Alles in [eckigen Klammern] ist ein Platzhalter und wird auf der Seite gelb markiert. Einfach ersetzen und neu bauen.",
+  "firma": {
+    "name": "Mustermann Klima- & Kältetechnik",
+    "kurz": "Mustermann Klima",
+    "inhaber": "[Vorname Nachname]",
+    "rechtsform": "[Einzelunternehmen]",
+    "strasse": "[Straße Hausnummer]",
+    "plz_ort": "[PLZ Ort]",
+    "telefon": "[Telefonnummer]",
+    "email": "[info@ihre-domain.de]",
+    "ust_id": "[USt-IdNr. nach § 27a UStG, falls vorhanden]",
+    "berufsbezeichnung": "[z. B. Kälteanlagenbauermeister]",
+    "verliehen_in": "[Bundesrepublik Deutschland]",
+    "handwerkskammer": "[Name und Anschrift der zuständigen Handwerkskammer]",
+    "handwerksrolle": "[Eintragungsnummer in der Handwerksrolle]",
+    "fgase": "[Zertifikat nach ChemKlimaschutzV / EU-F-Gase-Verordnung, Nummer]",
+    "region": "[Ihrer Region]"
+  },
+  "seite": {
+    "url": "",
+    "entwurf": true
+  }
+}

@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<title>Klimaanlagen vom Fachbetrieb – {{raw firma.name}}</title>
+<meta name="description" content="Klimaanlagen für Wohnung, Haus und Büro: Beratung, Verkauf, Montage und Wartung vom zertifizierten Kälte-Fachbetrieb {{raw firma.name}}.">
+{{> head}}
+</head>
+<body>
+{{> header}}
+<main id="inhalt">
+
+<section class="hero">
+  <div class="wrap hero-inner">
+    <div class="hero-text">
+      <p class="eyebrow">Klima- & Kältetechnik vom Fachbetrieb</p>
+      <h1>Angenehmes Klima.<br><span class="grad">Das ganze Jahr.</span></h1>
+      <p class="lead">Klimaanlagen für Wohnung, Haus und Büro – leise, sparsam und sauber montiert. Beratung, Verkauf, Einbau und Wartung aus einer Hand, in {{firma.region}}.</p>
+      <div class="hero-cta">
+        <a class="btn" href="#kontakt">Kostenloses Angebot anfragen</a>
+        <a class="btn btn-ghost" href="{{link.tel}}">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.46.57 3.6a1 1 0 0 1-.25 1z"/></svg>
+          Anrufen
+        </a>
+      </div>
+      <ul class="hero-points">
+        <li><span>Kühlen <em>und</em> Heizen</span></li>
+        <li>Montage durch zertifizierte Kältetechniker</li>
+        <li>Wartung & Service danach</li>
+      </ul>
+    </div>
+    <div class="hero-art" aria-hidden="true">
+      <svg viewBox="0 0 480 400" class="unit-svg">
+        <defs>
+          <linearGradient id="g-wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eaf4ff"/><stop offset="1" stop-color="#d7e9fb"/></linearGradient>
+          <linearGradient id="g-unit" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eef3f8"/></linearGradient>
+          <linearGradient id="g-air" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#5bb6ff" stop-opacity=".9"/><stop offset="1" stop-color="#5bb6ff" stop-opacity="0"/></linearGradient>
+        </defs>
+        <rect x="10" y="10" width="460" height="380" rx="36" fill="url(#g-wall)"/>
+        <rect x="70" y="70" width="340" height="96" rx="22" fill="url(#g-unit)" stroke="#c9d8e8"/>
+        <rect x="96" y="136" width="288" height="10" rx="5" fill="#d9e4ef"/>
+        <circle cx="372" cy="98" r="5" fill="#33c27f"/>
+        <text x="100" y="108" font-size="20" font-weight="700" fill="#0b2a4a" font-family="Manrope, system-ui, sans-serif">22°C</text>
+        <g class="air">
+          <path d="M120 180c20 40 60 60 120 64" stroke="url(#g-air)" stroke-width="6" fill="none" stroke-linecap="round"/>
+          <path d="M200 182c14 50 50 84 120 92" stroke="url(#g-air)" stroke-width="6" fill="none" stroke-linecap="round"/>
+          <path d="M290 182c6 54 30 100 90 120" stroke="url(#g-air)" stroke-width="6" fill="none" stroke-linecap="round"/>
+        </g>
+        <g transform="translate(64 262)">
+          <rect width="150" height="84" rx="18" fill="#fff" stroke="#c9d8e8"/>
+          <text x="20" y="34" font-size="13" fill="#5a7089" font-family="Manrope, system-ui, sans-serif">Raumtemperatur</text>
+          <text x="20" y="66" font-size="28" font-weight="800" fill="#0b2a4a" font-family="Manrope, system-ui, sans-serif">22,0 °C</text>
+        </g>
+        <g transform="translate(300 300)">
+          <rect width="120" height="54" rx="27" fill="#0b2a4a"/>
+          <circle cx="27" cy="27" r="15" fill="#ff8a4c"/>
+          <text x="52" y="33" font-size="15" font-weight="700" fill="#fff" font-family="Manrope, system-ui, sans-serif">leise</text>
+        </g>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<section class="strip" aria-label="Unsere Stärken">
+  <div class="wrap strip-inner">
+    <div><strong>Fachbetrieb</strong><span>zertifiziert für Kältemittel</span></div>
+    <div><strong>Alles aus einer Hand</strong><span>Beratung bis Wartung</span></div>
+    <div><strong>Feste Preise</strong><span>transparentes Angebot</span></div>
+    <div><strong>Persönlich</strong><span>ein Ansprechpartner</span></div>
+  </div>
+</section>
+
+<section id="leistungen" class="section">
+  <div class="wrap">
+    <p class="eyebrow">Leistungen</p>
+    <h2>Von der ersten Idee bis zum kühlen Kopf</h2>
+    <div class="cards">
+      <article class="card">
+        <div class="ico"><svg viewBox="0 0 24 24"><path d="M4 5h16v10H4zM8 19h8M12 15v4"/></svg></div>
+        <h3>Beratung vor Ort</h3>
+        <p>Wir schauen uns Räume, Wände und den Platz fürs Außengerät an und rechnen die passende Leistung aus – statt zu groß oder zu klein zu kaufen.</p>
+      </article>
+      <article class="card">
+        <div class="ico"><svg viewBox="0 0 24 24"><path d="M3 7h18v7H3zM6 14v3M18 14v3M7 10.5h4"/></svg></div>
+        <h3>Verkauf & Auswahl</h3>
+        <p>Markengeräte für jedes Budget: leise Innengeräte, effiziente Inverter-Technik, auf Wunsch per App steuerbar.</p>
+      </article>
+      <article class="card">
+        <div class="ico"><svg viewBox="0 0 24 24"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.5-.5-.5-2.5z"/></svg></div>
+        <h3>Montage</h3>
+        <p>Saubere Leitungsführung, Kernbohrung, Kondensatablauf und Inbetriebnahme mit Dichtheitsprüfung – durch zertifiziertes Fachpersonal.</p>
+      </article>
+      <article class="card">
+        <div class="ico"><svg viewBox="0 0 24 24"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/><circle cx="12" cy="12" r="3.5"/></svg></div>
+        <h3>Kühlen & Heizen</h3>
+        <p>Moderne Split-Klimageräte sind Luft-Luft-Wärmepumpen: Im Sommer kühlen sie, in der Übergangszeit heizen sie effizient mit.</p>
+      </article>
+      <article class="card">
+        <div class="ico"><svg viewBox="0 0 24 24"><path d="M9 11l2 2 4-4"/><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6z"/></svg></div>
+        <h3>Wartung & Reinigung</h3>
+        <p>Regelmäßige Wartung hält die Luft hygienisch, die Stromkosten niedrig und die Anlage lange am Laufen.</p>
+      </article>
+      <article class="card">
+        <div class="ico"><svg viewBox="0 0 24 24"><path d="M12 2v6M8 4l4 4 4-4M4 14h16M6 14l1 7h10l1-7"/></svg></div>
+        <h3>Reparatur & Kältetechnik</h3>
+        <p>Störung, Kältemittelverlust oder Fehlercode? Wir finden die Ursache – auch bei Kühlräumen und gewerblicher Kälte.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="loesungen" class="section section-tint">
+  <div class="wrap">
+    <p class="eyebrow">Lösungen</p>
+    <h2>Die passende Anlage für jeden Raum</h2>
+    <div class="solutions">
+      <article class="sol">
+        <span class="tag">Beliebt</span>
+        <h3>Single-Split</h3>
+        <p>Ein Innengerät, ein Außengerät. Ideal für Schlafzimmer, Wohnzimmer oder das Büro unterm Dach.</p>
+        <ul><li>schnell montiert</li><li>sehr leise im Schlafmodus</li><li>günstiger Einstieg</li></ul>
+      </article>
+      <article class="sol">
+        <h3>Multi-Split</h3>
+        <p>Mehrere Räume, nur ein Außengerät. Jeder Raum lässt sich einzeln regeln.</p>
+        <ul><li>bis zu 5 Innengeräte</li><li>weniger Technik an der Fassade</li><li>flexibel erweiterbar</li></ul>
+      </article>
+      <article class="sol">
+        <h3>Gewerbe & Technik</h3>
+        <p>Büros, Praxen, Läden, Server- und Technikräume – mit Geräten, die auch im Dauerbetrieb zuverlässig laufen.</p>
+        <ul><li>Kassetten- und Kanalgeräte</li><li>Serverraum-Kühlung</li><li>Wartungsvertrag möglich</li></ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="ablauf" class="section">
+  <div class="wrap">
+    <p class="eyebrow">Ablauf</p>
+    <h2>In vier Schritten zur neuen Klimaanlage</h2>
+    <ol class="steps">
+      <li><strong>Anfrage</strong><span>Formular ausfüllen oder anrufen – gern mit ein paar Fotos von Raum und Außenwand.</span></li>
+      <li><strong>Beratung</strong><span>Wir kommen vorbei, messen aus und klären Geräteplatz, Leitungsweg und Strom.</span></li>
+      <li><strong>Angebot</strong><span>Sie bekommen ein klares Festpreis-Angebot inklusive Montage.</span></li>
+      <li><strong>Einbau</strong><span>Montage meist an einem Tag, Einweisung inklusive. Danach kümmern wir uns um die Wartung.</span></li>
+    </ol>
+  </div>
+</section>
+
+<section class="section section-dark">
+  <div class="wrap why">
+    <div>
+      <p class="eyebrow eyebrow-light">Warum ein Fachbetrieb?</p>
+      <h2>Klimaanlagen sind Kältetechnik – kein Baumarkt-Projekt.</h2>
+    </div>
+    <div class="why-list">
+      <p><strong>Gesetzlich geregelt:</strong> Arbeiten am Kältekreislauf von Split-Klimageräten dürfen nur zertifizierte Fachkräfte ausführen (EU-F-Gase-Verordnung).</p>
+      <p><strong>Garantie gesichert:</strong> Hersteller verlangen für die volle Garantie meist eine fachgerechte Montage und Inbetriebnahme.</p>
+      <p><strong>Effizient von Tag eins:</strong> Richtig dimensioniert, dicht und sauber befüllt – so läuft die Anlage leise und spart Strom.</p>
+    </div>
+  </div>
+</section>
+
+<section id="fragen" class="section">
+  <div class="wrap narrow">
+    <p class="eyebrow">Häufige Fragen</p>
+    <h2>Gut zu wissen</h2>
+    <div class="faq">
+      <details>
+        <summary>Was kostet eine Klimaanlage mit Montage?</summary>
+        <p>Das hängt vor allem von Raumgröße, Geräteklasse und Leitungsweg ab. Nach einem kurzen Termin vor Ort bekommen Sie ein verbindliches Festpreis-Angebot – ohne versteckte Kosten.</p>
+      </details>
+      <details>
+        <summary>Wie laut ist das Gerät?</summary>
+        <p>Moderne Innengeräte sind im leisesten Modus kaum hörbar – je nach Modell etwa so leise wie Flüstern. Für das Außengerät suchen wir einen Platz, der auch für die Nachbarn passt.</p>
+      </details>
+      <details>
+        <summary>Kann eine Klimaanlage auch heizen?</summary>
+        <p>Ja. Split-Klimageräte arbeiten als Luft-Luft-Wärmepumpe und können effizient heizen – ideal für die Übergangszeit oder einzelne Räume.</p>
+      </details>
+      <details>
+        <summary>Brauche ich eine Genehmigung?</summary>
+        <p>Im Einfamilienhaus meist nicht. In Mietwohnungen braucht es die Zustimmung des Vermieters, bei Eigentumswohnungen in der Regel einen Beschluss der Eigentümergemeinschaft. Wir helfen Ihnen bei den Unterlagen.</p>
+      </details>
+      <details>
+        <summary>Gibt es eine Förderung?</summary>
+        <p>Reine Luft-Luft-Klimageräte werden über die staatliche Heizungsförderung in der Regel nicht bezuschusst. Die Regeln ändern sich aber immer wieder – wir sagen Ihnen bei der Beratung, was aktuell gilt.</p>
+      </details>
+      <details>
+        <summary>Wie oft muss die Anlage gewartet werden?</summary>
+        <p>Wir empfehlen einmal im Jahr: Filter und Wärmetauscher reinigen, Kondensatablauf und Funktion prüfen. Je nach Kältemittelmenge sind Dichtheitsprüfungen zudem gesetzlich vorgeschrieben.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section id="kontakt" class="section section-tint">
+  <div class="wrap contact">
+    <div class="contact-intro">
+      <p class="eyebrow">Kontakt</p>
+      <h2>Unverbindlich anfragen</h2>
+      <p>Schreiben Sie uns kurz, worum es geht – wir melden uns schnellstmöglich bei Ihnen.</p>
+      <div class="contact-ways">
+        <a class="way" href="{{link.tel}}"><span>Telefon</span><strong>{{firma.telefon}}</strong></a>
+        <a class="way" href="{{link.mail}}"><span>E-Mail</span><strong>{{firma.email}}</strong></a>
+      </div>
+    </div>
+    <form class="form" id="anfrage" data-mail="{{raw firma.email}}" novalidate>
+      <div class="row">
+        <label>Name<input name="name" autocomplete="name" required></label>
+        <label>Telefon<input name="telefon" type="tel" autocomplete="tel"></label>
+      </div>
+      <div class="row">
+        <label>E-Mail<input name="email" type="email" autocomplete="email"></label>
+        <label>PLZ / Ort<input name="ort" autocomplete="address-level2"></label>
+      </div>
+      <label>Worum geht es?
+        <select name="thema">
+          <option>Neue Klimaanlage</option>
+          <option>Wartung / Reinigung</option>
+          <option>Reparatur / Störung</option>
+          <option>Gewerbe / Kältetechnik</option>
+          <option>Etwas anderes</option>
+        </select>
+      </label>
+      <label>Nachricht<textarea name="nachricht" rows="5" placeholder="z. B. Schlafzimmer, ca. 16 m², Dachgeschoss, Außengerät auf dem Balkon"></textarea></label>
+      <p class="form-note">Mit „Anfrage senden“ öffnet sich Ihr E-Mail-Programm mit Ihrer Nachricht – Sie schicken sie selbst ab. Wir verwenden Ihre Angaben nur zur Bearbeitung der Anfrage. Mehr dazu in der <a href="datenschutz.html">Datenschutzerklärung</a>.</p>
+      <p class="form-error" hidden>Bitte geben Sie Ihren Namen und eine Telefonnummer oder E-Mail-Adresse an.</p>
+      <button class="btn" type="submit">Anfrage senden</button>
+    </form>
+  </div>
+</section>
+
+</main>
+{{> footer}}
+</body>
+</html>

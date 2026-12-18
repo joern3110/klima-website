@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<title>Impressum – {{raw firma.name}}</title>
+<meta name="description" content="Impressum von {{raw firma.name}}.">
+{{> head}}
+</head>
+<body>
+{{> header}}
+<main id="inhalt" class="section legal">
+  <div class="wrap narrow">
+    <h1>Impressum</h1>
+
+    <h2>Angaben gemäß § 5 DDG</h2>
+    <p>{{firma.name}}<br>
+      Inhaber: {{firma.inhaber}}<br>
+      Rechtsform: {{firma.rechtsform}}<br>
+      {{firma.strasse}}<br>
+      {{firma.plz_ort}}</p>
+
+    <h2>Kontakt</h2>
+    <p>Telefon: <a href="{{link.tel}}">{{firma.telefon}}</a><br>
+      E-Mail: <a href="{{link.mail}}">{{firma.email}}</a></p>
+
+    <h2>Umsatzsteuer</h2>
+    <p>Umsatzsteuer-Identifikationsnummer gemäß § 27a Umsatzsteuergesetz:<br>{{firma.ust_id}}</p>
+
+    <h2>Angaben zur Berufsausübung</h2>
+    <p>Berufsbezeichnung: {{firma.berufsbezeichnung}}<br>
+      Verliehen in: {{firma.verliehen_in}}<br>
+      Zuständige Kammer: {{firma.handwerkskammer}}<br>
+      Eintragung in der Handwerksrolle: {{firma.handwerksrolle}}</p>
+    <p>Es gilt die Handwerksordnung (HwO), abrufbar unter
+      <a href="https://www.gesetze-im-internet.de/hwo/" rel="noopener">www.gesetze-im-internet.de/hwo</a>.</p>
+    <p>Zertifizierung für Tätigkeiten mit fluorierten Treibhausgasen (Kältemittel): {{firma.fgase}}</p>
+
+    <h2>Verbraucherstreitbeilegung</h2>
+    <p>Wir sind nicht bereit und nicht verpflichtet, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen.</p>
+
+    <h2>Haftung für Links</h2>
+    <p>Diese Seite enthält Links zu Webseiten Dritter, auf deren Inhalte wir keinen Einfluss haben. Für diese Inhalte ist der jeweilige Anbieter verantwortlich. Bei Bekanntwerden von Rechtsverletzungen entfernen wir solche Links umgehend.</p>
+  </div>
+</main>
+{{> footer}}
+</body>
+</html>
