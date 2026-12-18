@@ -1,2 +1,5 @@
 dist/
 node_modules/
+# Klartext-Verträge NIE ins Repo – nur die verschlüsselten Dateien in src/portal-data/
+vertraege/
+*.klartext.json

@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<title>Serviceportal – {{raw firma.name}}</title>
+<meta name="description" content="Serviceportal für Kunden von {{raw firma.name}}: Wartungsvertrag, Anlagen und Termine einsehen.">
+<meta name="robots" content="noindex, nofollow">
+{{> head}}
+<script src="assets/js/portal-crypto.js" defer></script>
+<script src="assets/js/portal.js" defer></script>
+</head>
+<body class="portal-body">
+{{> header}}
+<main id="inhalt" class="section portal">
+  <div class="wrap">
+
+    <section class="login" id="login">
+      <div class="login-intro">
+        <p class="eyebrow">Serviceportal</p>
+        <h1>Ihr Wartungsvertrag auf einen Blick</h1>
+        <p class="lead">Vertragsdaten, Ihre Anlagen, die nächste Wartung und alle bisherigen Einsätze – jederzeit abrufbar.</p>
+        <ul class="secure-list">
+          <li><strong>256-Bit-AES-Verschlüsselung</strong><span>Ihre Daten liegen ausschließlich verschlüsselt vor.</span></li>
+          <li><strong>Entschlüsselung nur bei Ihnen</strong><span>Der Zugangscode verlässt Ihr Gerät nicht – auch wir und unser Hoster können Ihre Daten ohne ihn nicht lesen.</span></li>
+          <li><strong>Keine Cookies, kein Tracking</strong><span>Beim Schließen der Seite sind Sie automatisch abgemeldet.</span></li>
+        </ul>
+      </div>
+      <form class="form login-form" id="login-form" novalidate>
+        <div class="lock" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="4.5" y="10.5" width="15" height="10" rx="2.5"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3"/></svg></div>
+        <h2>Anmelden</h2>
+        <label>Kundennummer<input name="kundennummer" autocomplete="username" autocapitalize="characters" spellcheck="false" required></label>
+        <label>Zugangscode
+          <span class="pw">
+            <input name="code" type="password" autocomplete="current-password" autocapitalize="characters" spellcheck="false" placeholder="20-stelliger Code" required>
+            <button class="pw-toggle" type="button" aria-label="Zugangscode anzeigen">Anzeigen</button>
+          </span>
+        </label>
+        <p class="form-error" role="alert" hidden></p>
+        <button class="btn" type="submit"><span class="btn-label">Anmelden</span></button>
+        <p class="form-note">Ihre Kundennummer und Ihren Zugangscode finden Sie in Ihren Vertragsunterlagen. Code verloren? Rufen Sie uns an: <a href="{{link.tel}}">{{firma.telefon}}</a></p>
+        {{portal_demo}}
+      </form>
+    </section>
+
+    <section class="dash" id="dash" hidden aria-live="polite">
+      <div class="dash-head">
+        <div>
+          <p class="eyebrow">Serviceportal</p>
+          <h1 data-f="kunde.name"></h1>
+          <p class="muted"><span data-f="kunde.anschrift"></span> · Kundennr. <span data-f="kunde.kundennummer"></span></p>
+        </div>
+        <button class="btn btn-ghost btn-small" type="button" id="logout">Abmelden</button>
+      </div>
+
+      <div class="dash-grid">
+        <article class="panel panel-next">
+          <span class="panel-label">Nächste Wartung</span>
+          <strong class="big" data-f="termine.naechste_wartung" data-fmt="monat"></strong>
+          <span class="muted">Letzte Wartung: <span data-f="termine.letzte_wartung" data-fmt="datum"></span></span>
+          <a class="btn btn-small" id="termin-btn" href="#">Termin vereinbaren</a>
+        </article>
+
+        <article class="panel panel-contract">
+          <div class="panel-top">
+            <span class="panel-label">Ihr Vertrag</span>
+            <span class="badge" data-f="vertrag.status"></span>
+          </div>
+          <h2 data-f="vertrag.bezeichnung"></h2>
+          <dl class="facts">
+            <div><dt>Vertragsnummer</dt><dd data-f="vertrag.nummer"></dd></div>
+            <div><dt>Beginn</dt><dd data-f="vertrag.beginn" data-fmt="datum"></dd></div>
+            <div><dt>Laufzeit</dt><dd data-f="vertrag.laufzeit"></dd></div>
+            <div><dt>Kündigungsfrist</dt><dd data-f="vertrag.kuendigungsfrist"></dd></div>
+            <div><dt>Preis</dt><dd data-f="vertrag.preis"></dd></div>
+          </dl>
+        </article>
+
+        <article class="panel panel-help">
+          <span class="panel-label">Störung?</span>
+          <p>Als Vertragskunde werden Sie bei Störungen bevorzugt eingeplant.</p>
+          <a class="way" href="{{link.tel}}"><span>Direkt anrufen</span><strong>{{firma.telefon}}</strong></a>
+        </article>
+      </div>
+
+      <section class="panel">
+        <h2>Enthaltene Leistungen</h2>
+        <ul class="checks" id="leistungen"></ul>
+      </section>
+
+      <section class="panel">
+        <h2>Ihre Anlagen</h2>
+        <div class="units" id="anlagen"></div>
+      </section>
+
+      <section class="panel">
+        <h2>Bisherige Einsätze</h2>
+        <ol class="timeline" id="historie"></ol>
+      </section>
+      <p class="muted small center">Aus Sicherheitsgründen werden Sie nach 15 Minuten ohne Aktivität automatisch abgemeldet.</p>
+    </section>
+
+    <template id="unit-tpl">
+      <article class="unit">
+        <strong data-k="bezeichnung"></strong>
+        <span class="muted" data-k="art"></span>
+        <dl class="facts facts-sm">
+          <div><dt>Modell</dt><dd data-k="modell"></dd></div>
+          <div><dt>Kältemittel</dt><dd data-k="kaeltemittel"></dd></div>
+          <div><dt>Füllmenge</dt><dd data-k="fuellmenge"></dd></div>
+          <div><dt>Baujahr</dt><dd data-k="baujahr"></dd></div>
+        </dl>
+      </article>
+    </template>
+  </div>
+</main>
+<div class="mail-target" hidden data-mail="{{raw firma.email}}"></div>
+{{> footer}}
+</body>
+</html>

@@ -29,8 +29,12 @@ site.entwurf_hinweis = site.seite.entwurf
   ? '<div class="draft-bar">Vorschau – diese Seite ist noch nicht veröffentlicht. Gelb markierte Angaben werden noch ergänzt.</div>'
   : '';
 
+site.portal_demo = site.seite.entwurf
+  ? '<div class="demo-box"><strong>Vorschau-Zugang zum Ausprobieren</strong><span>Kundennummer: <code>DEMO-1001</code></span><span>Zugangscode: <code>DEMO1-DEMO2-DEMO3-DEMO4</code></span></div>'
+  : '';
+
 const lookup = (key) => key.split('.').reduce((o, k) => (o == null ? undefined : o[k]), site);
-const HTML_KEYS = new Set(['robots', 'entwurf_hinweis']);
+const HTML_KEYS = new Set(['robots', 'entwurf_hinweis', 'portal_demo']);
 
 function render(tpl, depth = 0) {
   if (depth > 5) throw new Error('Teile verschachteln sich zu tief');
@@ -55,6 +59,13 @@ function copyDir(from, to) {
 
 fs.rmSync(out, { recursive: true, force: true });
 copyDir(path.join(root, 'src/assets'), path.join(out, 'assets'));
+// Verschlüsselte Verträge fürs Kundenportal (der Demo-Vertrag nur in der Vorschau)
+const DEMO_FILE = '4f16b1828d2df12be3963dd897f35b0f7aa6266d0c6cd4008300b1a6259a1b7a.json';
+fs.mkdirSync(path.join(out, 'portal-data'), { recursive: true });
+for (const f of fs.readdirSync(path.join(root, 'src/portal-data'))) {
+  if (!/^[0-9a-f]{64}\.json$/.test(f) || (f === DEMO_FILE && !site.seite.entwurf)) continue;
+  fs.copyFileSync(path.join(root, 'src/portal-data', f), path.join(out, 'portal-data', f));
+}
 for (const file of fs.readdirSync(path.join(root, 'src/pages'))) {
   const tpl = fs.readFileSync(path.join(root, 'src/pages', file), 'utf8');
   fs.writeFileSync(path.join(out, file), render(tpl));
